@@ -1,0 +1,52 @@
+body {
+  background-color: antiquewhite;
+  height: 100vh;
+  text-align: center;
+}
+
+.sectionPart {
+  background-color: white;
+  width: 30%;
+  display: inline-block;
+  text-align: justify;
+  padding: 20px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.sectionPart h1 {
+  font-size: 30px;
+  background: linear-gradient(to right, #faff00, #00e0ff);
+  display: inline-block;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-clip: text;
+  color: transparent;
+}
+.sectionPart span {
+  color: red;
+}
+
+.formSection {
+  text-align: center;
+}
+
+input {
+  background: linear-gradient(to right, #ff8a00, #dbff00);
+  width: 90%;
+  height: 30px;
+  border: none;
+  border-radius: 100px;
+}
+
+.formSection .halfLineInput {
+  width: 49%;
+  display: inline-block;
+  text-align: justify;
+}
+
+.formSection .fullLineInput{
+    text-align: justify;
+    margin: 10px;
+    display: inline-block;
+    width: 90%;
+}
+
