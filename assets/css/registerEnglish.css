@@ -39,6 +39,13 @@ input {
   border-radius: 100px;
 }
 
+.formSection .halfLineInput input {
+  box-shadow: 0 0 10px black;
+}
+.formSection .fullLineInput input {
+  box-shadow: 0 0 10px black;
+}
+
 .formSection .halfLineInput {
   width: 46%;
   display: inline-block;
@@ -73,17 +80,25 @@ input {
   vertical-align: sub;
 }
 
+.fullLineInput input::placeholder {
+    color: black;
+}
+
+.halfLineInput input::placeholder {
+    color: black;
+}
+
 button {
   width: 50%;
   height: 30px;
   border-radius: 100px;
   background-color: #ff8a00;
+  cursor: pointer;
 }
 
-.fullLineInput input::placeholder {
-  color: black;
+button:hover {
+    box-shadow: 0 0 10px black;
 }
-
-.halfLineInput input::placeholder {
-  color: black;
+button:focus {
+    box-shadow: 0 0 10px black inset;
 }

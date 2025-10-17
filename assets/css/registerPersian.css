@@ -1,7 +1,7 @@
 @font-face {
   font-family: vazir;
-  src: url('/assets/font/persianFont/vazir-font-v18.0.0/Vazir-Bold.woff');
-  src: url('/assets/font/persianFont/vazir-font-v18.0.0/Vazir-Bold.woff2');
+  src: url("/assets/font/persianFont/vazir-font-v18.0.0/Vazir-Bold.woff");
+  src: url("/assets/font/persianFont/vazir-font-v18.0.0/Vazir-Bold.woff2");
 }
 
 body {
@@ -46,6 +46,12 @@ input {
   border: none;
   border-radius: 100px;
 }
+.formSection .halfLineInput input {
+  box-shadow: 0 0 10px black;
+}
+.formSection .fullLineInput input {
+  box-shadow: 0 0 10px black;
+}
 
 .formSection .halfLineInput {
   width: 46%;
@@ -81,17 +87,29 @@ input {
   vertical-align: sub;
 }
 
-button {
-  width: 50%;
-  height: 30px;
-  border-radius: 100px;
-  background-color: #ff8a00;
-}
-
 .fullLineInput input::placeholder {
   color: black;
 }
 
 .halfLineInput input::placeholder {
   color: black;
+}
+
+button {
+  width: 50%;
+  height: 30px;
+  border-radius: 100px;
+  background-color: #ff8a00;
+  cursor: pointer;
+  transition-property: all;
+  transition-duration: 1s;
+}
+
+button:hover {
+  box-shadow: 0 0 10px black;
+}
+
+button:focus {
+  box-shadow: 0 0 10px black inset;
+  background-color: #dbff00;
 }
