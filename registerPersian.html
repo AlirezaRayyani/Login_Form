@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/assets/css/registerPersian.css" />
+    <title>Register Form</title>
+  </head>
+  <body>
+    <section class="sectionPart">
+      <!-------------------------------------------------------------------------->
+      <div>
+        <h1>ثبت نام</h1>
+        <h5>بیایید یک <span>کاربری</span> ایجاد کنیم</h5>
+      </div>
+      <!--------------------------------------------------------------------------->
+      <form class="formSection" action="">
+        <!------------------------------------------------------------------------->
+        <div class="halfLineInput">
+          <label>نام</label> <br />
+          <input type="text" required placeholder="لطفا نام خود را وارد کنید" />
+        </div>
+        <div class="halfLineInput">
+          <label>نام خانوادگی</label> <br />
+          <input
+            type="text"
+            required
+            placeholder="لطفا نام خانوادگی خود را وارد کنید"
+          />
+        </div>
+        <!------------------------------------------------------------------------->
+        <div class="radioSection">
+          <label>جنسیت</label> <br />
+          <div class="radioBox">
+            <div class="checkboxSection">
+              <label>آقا</label>
+              <input class="checkbox" type="radio" name="Gender" />
+              <label>خانم</label>
+              <input class="checkbox" type="radio" name="Gender" />
+            </div>
+          </div>
+        </div>
+        <!------------------------------------------------------------------------->
+        <div class="fullLineInput">
+          <label>ایمیل</label> <br />
+          <input type="email" required placeholder="لطفا ایمیل خود را وارد کنید" />
+        </div>
+        <div class="fullLineInput">
+          <label>تکرار ایمیل</label> <br />
+          <input type="email" required placeholder="لطفا ایمیل خود را تکرار کنید" />
+        </div>
+        <div class="fullLineInput">
+          <label>گذرواژه</label> <br />
+          <input
+            type="password"
+            required
+            placeholder="لطفا پسورد خود را وارد کنید"
+          />
+        </div>
+        <div class="fullLineInput">
+          <label>تکرار گذرواژه</label> <br />
+          <input
+            type="password"
+            required
+            placeholder="لطفا پسورد خود را تکرار کنید"
+          />
+        </div>
+        <!------------------------------------------------------------------------->
+        <div class="checkboxSection">
+          <input class="checkbox" type="checkbox" placeholder="" />
+          <label>قوانین و مقررات را می پذیرم</label> <br />
+        </div>
+        <!------------------------------------------------------------------------->
+        <div type="submit">
+          <button type="submit">تایید</button>
+        </div>
+        <!------------------------------------------------------------------------->
+      </form>
+    </section>
+  </body>
+</html>
